@@ -11,7 +11,7 @@
 
 <body>
 <body>
-    <img src="/frontend/easySharelogo.png" alt="easyShare logo" class="logo">
+    <img src="../easySharelogo.png" alt="easyShare logo" class="logo">
 
     <section class="download">
         <img class="download__icon" src="/img/download-sd.svg" alt="inshare-download">
@@ -20,7 +20,7 @@
         <% } else { %>
         <h2>Your file is ready to download</h2>
         <p>Link expires in 24 hours</p>
-        <div class="download__meta">
+        <div class="download__meta"> 
             <h4><%= fileName %></h4>
             <small><%= Math.round(parseInt(fileSize) / 1024) %> KB</small>
         </div>
