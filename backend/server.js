@@ -23,7 +23,7 @@ connectDB(); // Establish MongoDB connection
 
 
 
-app.use(cors(corsOptions));
+app.use(cors());
 
 //Template engine
 app.set('view engine', 'ejs');
