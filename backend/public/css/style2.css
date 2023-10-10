@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: #090979;
+    background: #14051E;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -15,6 +15,9 @@ body {
     justify-content: center;
     color: var(--text-color);
     margin: 0;
+}
+.p{
+    font-family: 'Courier New', Courier, monospace;
 }
 
 .logo {

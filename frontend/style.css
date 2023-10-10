@@ -9,8 +9,7 @@ body {
   font-family: system-ui;
   /* background: var(--main-bg-color); */
   background: #14051E;
-  height: 98vh;
-  overflow: hidden;
+  overflow: auto;
 }
 
 .logo {
@@ -18,7 +17,9 @@ body {
   top: 10px;
   left: 10px;
   width: 150px;
+  border-radius: 50%;
 }
+
 
 .image-vector {
   width: 50vw;
@@ -26,11 +27,39 @@ body {
   background: url(/undraw-upload.svg) no-repeat center;
   background-size: contain;
 }
+.about-container{
+  color: white;
+  margin-top:10rem ;
+  margin-bottom: 5rem;
+  width: 60%;
+}
+
+.about-container h1{
+  font-size: 55px;
+  color: #8ecae6;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.about-container h2{
+  font-size: 35px;
+}
+
+.about-container p{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 18px;
+}
+
+.about_logo{
+  position: relative;
+  width: 75px;
+  height: 100px;
+}
 
 body,
 .upload-container,
 .drop-zone {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
 }
@@ -43,12 +72,13 @@ body,
   background: #ffffff;
   border-radius: 25px;
   box-shadow: 0px 20px 20px 0px #00000017;
+  margin-bottom: 40px;
 }
 
 .drop-zone {
   width: var(--container-width);
   min-height: 200px;
-  border: 2px dashed var(--border-color);
+  border: 2px dashed #023047 ;
   border-radius: 10px;
   margin: 30px;
   transition: 0.2s all ease-in;
@@ -182,7 +212,7 @@ body,
   font-size: 20px;
   border: 2px dashed var(--border-color);
   border-radius: 6px;
-  background: #f5fcff;
+  background: #e4eef3;
   color: #607d8b;
 }
 
