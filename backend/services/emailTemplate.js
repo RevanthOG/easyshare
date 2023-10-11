@@ -152,8 +152,7 @@ module.exports = ({emailFrom, downloadLink, size, expires}) => {
                             </td>
                             </tr>
                             <tr>
-                            <td class="content-block powered-by" style="font-family: sans-serif; vertical-align: top; padding-bottom: 10px; padding-top: 10px; font-size: 12px; color: #999999; text-align: center;">
-                                Powered by style="color: #999999; font-size: 12px; text-align: center; text-decoration: none;">Revanth O G</a>.
+                            <td class="content-block powered-by" style="font-family: sans-serif; vertical-align: top; padding-bottom: 10px; padding-top: 10px; font-size: 12px; color: #999999; text-align: center;"><p>Revanth O G</p>.
                             </td>
                             </tr>
                         </table>
