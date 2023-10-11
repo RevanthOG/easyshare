@@ -123,7 +123,7 @@ const onFileUploadSuccess = (res) => {
 
   // remove the disabled attribute from form btn & make text send
   emailForm[2].removeAttribute("disabled");
-  emailForm[2].innerText = "Send";
+  emailForm[2].innerText = "Sent";
   progressContainer.style.display = "none"; // hide the box
 
   try {
@@ -155,6 +155,9 @@ emailForm.addEventListener("submit", (e) => {
   // disable the button
   // emailForm[2].setAttribute("disabled", "true");
   // emailForm[2].innerText = "Sending";
+
+
+  //fixed the error in the above line
   emailForm.elements["to-email"].setAttribute("disabled", "true");
   emailForm.elements["to-email"].innerText = "Sending";
 
