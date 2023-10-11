@@ -153,8 +153,11 @@ emailForm.addEventListener("submit", (e) => {
   e.preventDefault(); // stop submission
 
   // disable the button
-  emailForm[2].setAttribute("disabled", "true");
-  emailForm[2].innerText = "Sending";
+  // emailForm[2].setAttribute("disabled", "true");
+  // emailForm[2].innerText = "Sending";
+  emailForm.elements["to-email"].setAttribute("disabled", "true");
+  emailForm.elements["to-email"].innerText = "Sending";
+
 
   const url = fileURL.value;
 
