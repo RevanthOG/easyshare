@@ -123,16 +123,8 @@ const onFileUploadSuccess = (res) => {
 
   // remove the disabled attribute from form btn & make text send
   emailForm[2].removeAttribute("disabled");
-  emailForm[2].innerText = "Sent";
+  emailForm[2].innerText = "Send";
   progressContainer.style.display = "none"; // hide the box
-
-  const resetSendButton = () => {
-    emailForm.elements["to-email"].removeAttribute("disabled");
-    emailForm.elements["to-email"].innerText = "Send";
-  };
-  
-  // Event listener to reset the "Send" button text when the page loads
-  window.addEventListener('load', resetSendButton);
 
   try {
     // Check if response is empty
@@ -167,7 +159,7 @@ emailForm.addEventListener("submit", (e) => {
 
   //fixed the error in the above line
   emailForm.elements["to-email"].setAttribute("disabled", "true");
-  emailForm.elements["to-email"].innerText = "Sending";
+  emailForm.elements["to-email"].innerText = "Sent";
 
 
   const url = fileURL.value;
