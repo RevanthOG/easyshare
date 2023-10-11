@@ -11,6 +11,7 @@ body {
   background: #14051E;
   overflow: auto;
 }
+ 
 
 .logo {
   position: absolute;
@@ -21,30 +22,64 @@ body {
 }
 
 
-.image-vector {
-  width: 50vw;
-  height: 50vh;
+/* .image-vector {
+  width: 30vw;
+  height: 30vh;
   background: url(/undraw-upload.svg) no-repeat center;
   background-size: contain;
+} */
+
+.image-vector {
+  width: 100%; /* Make the image take full width */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Adjust the image as a block element */
+  margin: 0 auto;
 }
-.about-container{
+
+
+.container-wrapper {
+  display: flex;
+  align-items: center; /* Vertically center the content*/
+}
+
+
+.about-container1{
   color: white;
   margin-top:10rem ;
   margin-bottom: 5rem;
+  padding: 20px;
   width: 60%;
+  box-sizing: border-box;
+}
+.about-container1 {
+  border-right: 4px solid #605f8b; /* Add a right border */
 }
 
-.about-container h1{
+.about-container2{
+  width: 40%;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+
+.about-container2 img {
+  width: 50vh;
+  height: 50vh;
+  object-fit: contain;
+}
+
+
+.about-container1 h1{
   font-size: 55px;
   color: #8ecae6;
   font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 
-.about-container h2{
+.about-container1 h2{
   font-size: 35px;
 }
 
-.about-container p{
+.about-container1 p{
   font-family: 'Courier New', Courier, monospace;
   font-size: 18px;
 }
@@ -302,6 +337,9 @@ body,
   }
   .image-vector {
     display: none;
+  }
+  .about-container1{
+    border: none;
   }
   .email-container .filed {
     flex-direction: column;
