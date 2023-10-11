@@ -126,6 +126,14 @@ const onFileUploadSuccess = (res) => {
   emailForm[2].innerText = "Sent";
   progressContainer.style.display = "none"; // hide the box
 
+  const resetSendButton = () => {
+    emailForm.elements["to-email"].removeAttribute("disabled");
+    emailForm.elements["to-email"].innerText = "Send";
+  };
+  
+  // Event listener to reset the "Send" button text when the page loads
+  window.addEventListener('load', resetSendButton);
+
   try {
     // Check if response is empty
     if (!res.trim()) {
